@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.bellbella.com.ico",
     "slug": "bell-bella",
     "status": "down",
-    "uptime": "23.77%",
-    "uptimeDay": "46.75%",
-    "uptimeWeek": "92.39%",
-    "uptimeMonth": "56.06%",
+    "uptime": "23.76%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "78.38%",
+    "uptimeMonth": "52.83%",
     "uptimeYear": "34.27%",
     "time": 359,
-    "timeDay": 190,
-    "timeWeek": 262,
-    "timeMonth": 170,
+    "timeDay": 247,
+    "timeWeek": 269,
+    "timeMonth": 173,
     "timeYear": 315,
     "dailyMinutesDown": {
       "2026-01-07": 1166,
@@ -27,7 +27,6 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
       "2026-02-03": 800,
       "2026-02-02": 1440,
       "2026-02-01": 1440,
@@ -283,7 +282,8 @@
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 755,
-      "2026-12-26": 221,
+      "2026-12-27": 193,
+      "2026-12-26": 1440,
       "2026-12-25": 546
     }
   },
@@ -293,16 +293,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.usertoken.com.ico",
     "slug": "user-token",
     "status": "up",
-    "uptime": "69.66%",
+    "uptime": "69.67%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 222,
-    "timeDay": 270,
-    "timeWeek": 186,
-    "timeMonth": 177,
-    "timeYear": 218,
+    "timeDay": 186,
+    "timeWeek": 184,
+    "timeMonth": 175,
+    "timeYear": 217,
     "dailyMinutesDown": {}
   },
   {
@@ -322,7 +322,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-26": 221,
+      "2026-12-27": 193,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -685,8 +686,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   }
 ]
